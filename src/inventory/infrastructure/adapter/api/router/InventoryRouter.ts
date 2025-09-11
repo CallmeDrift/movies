@@ -4,20 +4,20 @@ import InventoryController from "../controller/InventoryController";
 
 export default class InventoryRouter extends AbstractRouter {
   constructor(private readonly inventoryController: InventoryController) {
-    super("/api/v1.0/inventory");
+    super("/api");
     this.routes();
   }
 
   protected routes(): void {
     this.router.post(
-      "/movements",
+      "/v1.0/inventory/movements",
       authenticate,
       authorize(["inventory_operator", "inventory_manager", "administrator"]),
       this.inventoryController.registerMovement
     );
 
     this.router.get(
-      "/movements/report",
+      "/v1/inventory/movements/report",
       authenticate,
       authorize(["inventory_manager", "administrator"]),
       this.inventoryController.generateReport

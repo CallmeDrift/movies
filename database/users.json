@@ -1,17 +1,17 @@
 [
   {
-    "username": "operario1",
-    "password": "1234",
+    "username": "operario@parcial.com",
+    "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "inventory_operator"
   },
   {
-    "username": "manager1",
-    "password": "1234",
+    "username": "manager@parcial.com",
+    "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "inventory_manager"
   },
   {
-    "username": "admin1",
-    "password": "1234",
+    "username": "admin@parcial.com",
+    "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "administrator"
   }
 ]
