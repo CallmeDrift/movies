@@ -4,7 +4,7 @@ import { AuthController } from '../controller/AuthController';
 
 export default class AuthRouter extends AbstractRouter {
   constructor(private readonly authController: AuthController) {
-    super('/auth');
+    super('/api/v1.0/auth');
     this.routes();
   }
 

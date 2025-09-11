@@ -23,6 +23,7 @@ export default class Server {
 
   private readonly routes = (): void => {
     this.routers.forEach((router) => {
+      console.log("mounting router for path:", (router as any).path);
       router.attach(this.app)
     })
   }

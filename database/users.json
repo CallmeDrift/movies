@@ -1,0 +1,17 @@
+[
+  {
+    "username": "operario1",
+    "password": "1234",
+    "role": "inventory_operator"
+  },
+  {
+    "username": "manager1",
+    "password": "1234",
+    "role": "inventory_manager"
+  },
+  {
+    "username": "admin1",
+    "password": "1234",
+    "role": "administrator"
+  }
+]
