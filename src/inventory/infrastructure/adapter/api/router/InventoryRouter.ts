@@ -15,5 +15,12 @@ export default class InventoryRouter extends AbstractRouter {
       authorize(["inventory_operator", "inventory_manager", "administrator"]),
       this.inventoryController.registerMovement
     );
+
+    this.router.get(
+      "/movements/report",
+      authenticate,
+      authorize(["inventory_manager", "administrator"]),
+      this.inventoryController.generateReport
+    );
   }
 }

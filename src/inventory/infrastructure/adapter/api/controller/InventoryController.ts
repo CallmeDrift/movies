@@ -1,8 +1,12 @@
+import { GenerateReportUseCase } from "../../../../application/usecase/GenerateReportUseCase";
 import { RegisterMovementUseCase } from "../../../../domain/port/driver/usecase/RegisterMovementUseCase";
 import { Request, Response } from "express";
 
 export default class InventoryController {
-  constructor(private readonly registerMovementUseCase: RegisterMovementUseCase) { }
+  constructor(
+    private readonly registerMovementUseCase: RegisterMovementUseCase,
+    private readonly generateReportUseCase: GenerateReportUseCase
+  ) {}
 
   registerMovement = async (req: Request, res: Response): Promise<void> => {
     try {
@@ -32,6 +36,21 @@ export default class InventoryController {
         timestamp: movement.timestamp,
         usuarioId: movement.userId,
       });
+    } catch (error: any) {
+      res.status(500).json({ error: error.message });
+    }
+  };
+
+  generateReport = async (req: Request, res: Response): Promise<void> => {
+    try {
+      const { date } = req.query;
+      if (!date) {
+        res.status(400).json({ error: "Missing 'date' query param (YYYY-MM-DD)" });
+        return;
+      }
+
+      const report = await this.generateReportUseCase.execute(date as string);
+      res.status(200).json(report);
     } catch (error: any) {
       res.status(500).json({ error: error.message });
     }
