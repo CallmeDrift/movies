@@ -12,7 +12,7 @@ export function authenticate(req: Request, res: Response, next: NextFunction): v
     return
   }
 
-  // Manejar posible array (raro) o string
+
   const header = Array.isArray(authHeader) ? authHeader[0] : authHeader as string
   const parts = header.split(' ')
   if (parts.length !== 2 || parts[0] !== 'Bearer') {
@@ -28,7 +28,6 @@ export function authenticate(req: Request, res: Response, next: NextFunction): v
 
   try {
     const payload = jwtProvider.verifyToken(token) as JwtPayload
-    // Guarda info útil en req.user para usar en controladores / authorize
     ;(req as any).user = payload
     next()
     return
@@ -38,7 +37,7 @@ export function authenticate(req: Request, res: Response, next: NextFunction): v
   }
 }
 
-// --- authorize middleware factory ---
+
 export const authorize = (roles: string[]): RequestHandler => {
   return (req: Request, res: Response, next: NextFunction): void => {
     const user = (req as any).user as JwtPayload | undefined

@@ -54,7 +54,7 @@ export default class InventoryController {
 
   generateReport = async (req: Request, res: Response): Promise<void> => {
     try {
-      const { fecha } = req.query; // ahora usamos 'fecha'
+      const { fecha } = req.query; 
       if (!fecha || typeof fecha !== 'string') {
         res.status(400).json({ error: "Missing 'fecha' query param (YYYY-MM-DD)" });
         return;

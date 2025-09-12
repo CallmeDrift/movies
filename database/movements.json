@@ -68,5 +68,33 @@
     "type": "ENTRADA",
     "userId": "2",
     "timestamp": "2025-09-12T02:42:47.159Z"
+  },
+  {
+    "id": "1757649765996-682",
+    "productCode": "FNAF 1",
+    "type": "ENTRADA",
+    "userId": "2",
+    "timestamp": "2025-09-12T04:02:45.996Z"
+  },
+  {
+    "id": "1757651652458-314",
+    "productCode": "Dragon Ball Broly",
+    "type": "ENTRADA",
+    "userId": "2",
+    "timestamp": "2025-09-12T04:34:12.459Z"
+  },
+  {
+    "id": "1757651680563-227",
+    "productCode": "Dragon Ball Broly",
+    "type": "ENTRADA",
+    "userId": "2",
+    "timestamp": "2025-09-12T04:34:40.563Z"
+  },
+  {
+    "id": "1757694096119-469",
+    "productCode": "Lestharkin",
+    "type": "ENTRADA",
+    "userId": "2",
+    "timestamp": "2025-09-12T16:21:36.119Z"
   }
 ]
