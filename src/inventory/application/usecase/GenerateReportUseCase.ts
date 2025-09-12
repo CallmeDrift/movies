@@ -28,7 +28,7 @@ export class GenerateReportUseCase {
           codigoProducto: m.productCode,
           hora: (() => {
             const timePart = d.toISOString().split("T")[1];
-            return timePart ? timePart.split("Z")[0] : ""; // solo hora corregida
+            return timePart ? timePart.split("Z")[0] : ""; 
           })(),
           tipoMovimiento: m.type,
           usuarioId: m.userId,
