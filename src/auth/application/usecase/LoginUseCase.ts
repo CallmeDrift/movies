@@ -11,7 +11,6 @@ export class LoginUseCase {
     const user = await this.userRepository.findByUsername(username);
     if (!user) throw new Error("Usuario no encontrado");
 
-    // ✅ Comparamos el password plano con el hash almacenado
     const isMatch = await bcrypt.compare(password, user.passwordHash);
     if (!isMatch) throw new Error("Contraseña incorrecta");
 

@@ -1,15 +1,18 @@
 [
   {
+    "nombreUsuario": "Goku Dominguez",
     "username": "operario@parcial.com",
     "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "inventory_operator"
   },
   {
+    "nombreUsuario": "Jesus Falon",
     "username": "manager@parcial.com",
     "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "inventory_manager"
   },
   {
+    "nombreUsuario": "Assetto Fuentes",
     "username": "admin@parcial.com",
     "password": "$2a$10$mQoB.9mTeZEwGsvTnu7HSOOv0ILnEdQ0eCoyXjZ8zf9/koyzG/FKe",
     "role": "administrator"

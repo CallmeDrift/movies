@@ -10,14 +10,14 @@ export default class InventoryRouter extends AbstractRouter {
 
   protected routes(): void {
     this.router.post(
-      "/v1.0/inventory/movements",
+      "/v1.0/inventario/movimientos",
       authenticate,
       authorize(["inventory_operator", "inventory_manager", "administrator"]),
       this.inventoryController.registerMovement
     );
 
     this.router.get(
-      "/v1/inventory/movements/report",
+      "/v1/inventario/reportes",
       authenticate,
       authorize(["inventory_manager", "administrator"]),
       this.inventoryController.generateReport

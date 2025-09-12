@@ -35,38 +35,38 @@
     "timestamp": "2025-09-11T19:06:23.309Z"
   },
   {
-    "id": "1757617893900-481",
-    "productCode": "kimetsu",
+    "id": "1757636748551-445",
+    "productCode": "ZZZ",
     "type": "SALIDA",
-    "userId": "1",
-    "timestamp": "2025-09-11T19:11:33.900Z"
+    "userId": "2",
+    "timestamp": "2025-09-12T00:25:48.551Z"
   },
   {
-    "id": "1757629302428-435",
-    "productCode": "SeeleVsSeeleRoja",
+    "id": "1757638971345-96",
+    "productCode": "ZZZ",
+    "type": "SALIDA",
+    "userId": "2",
+    "timestamp": "2025-09-12T01:02:51.345Z"
+  },
+  {
+    "id": "1757639748464-467",
+    "productCode": "ZZZ",
+    "type": "SALIDA",
+    "userId": "2",
+    "timestamp": "2025-09-12T01:15:48.464Z"
+  },
+  {
+    "id": "1757644638224-787",
+    "productCode": "FUNCIONAAAAAA",
     "type": "ENTRADA",
     "userId": "2",
-    "timestamp": "2025-09-11T22:21:42.428Z"
+    "timestamp": "2025-09-12T02:37:18.224Z"
   },
   {
-    "id": "1757629313943-326",
-    "productCode": "SeeleVsSeeleRoja",
-    "type": "ENTRADAs",
+    "id": "1757644967159-772",
+    "productCode": "FUNCIONAAAAAA",
+    "type": "ENTRADA",
     "userId": "2",
-    "timestamp": "2025-09-11T22:21:53.943Z"
-  },
-  {
-    "id": "1757632890316-687",
-    "productCode": "SeeleVsSeeleRoja",
-    "type": "ENTRADAs",
-    "userId": "2",
-    "timestamp": "2025-09-11T23:21:30.316Z"
-  },
-  {
-    "id": "1757632901619-710",
-    "productCode": "SeeleVsSeeleRoja",
-    "type": "ENTRADAs",
-    "userId": "2",
-    "timestamp": "2025-09-11T23:21:41.619Z"
+    "timestamp": "2025-09-12T02:42:47.159Z"
   }
 ]
